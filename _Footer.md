@@ -1,1 +1,1 @@
-The computer aspects used were floor, normal material, and ortho. Floor rounds number down to a whole number, normal material sets rgb colors to every point on a xyz plane, and ortho is a cropping tool.
+The computer aspects used were floor, normal material, and ortho. Floor rounds number down to a whole number, normal material sets rgb colors to every point on a xyz plane, so that at any perspective the cube with have different colors, and ortho is a cropping tool.
